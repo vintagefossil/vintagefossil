@@ -7,9 +7,11 @@
 <img align="left" width="210" src="https://github.com/user-attachments/assets/e7a5750f-29f7-4953-9829-41bb99e37626" alt="Description">
 <img align="right" width="220" src="https://github.com/user-attachments/assets/93398c00-67b4-4455-9fac-7289799f3c57" alt="Fossilwall">
 
+
+
 <p align="middle">
-  <img width="17" alt="image" src="https://github.com/user-attachments/assets/4edfbed2-376a-4564-bbd4-71830941bed6" /> 𝐲𝐞𝐬𝐬 ಄ 𝐬𝐡𝐞𝐥𝐥𝐲 ಄ <a href="https://en.pronouns.page/@vintageshelly">𝐞𝐭𝐜</a><br>
-  𝟓𝐭𝐞𝐞𝐧 <img width="21" alt="image" src="https://github.com/user-attachments/assets/e15326c2-0a59-4c78-ad91-7afe14dfdce6" /> 𝐦𝐨𝐫𝐨𝐜𝐜𝐚𝐧<br>
+  <img width="17" alt="image" src="https://github.com/user-attachments/assets/f8ef30cf-50e8-420a-91f6-36973702cd1f" /> 𝐲𝐞𝐬𝐬 ಄ 𝐬𝐡𝐞𝐥𝐥𝐲 ಄ <a href="https://en.pronouns.page/@vintageshelly">𝐞𝐭𝐜</a><br>
+  𝟓𝐭𝐞𝐞𝐧 <img width="21" alt="image" src="https://github.com/user-attachments/assets/904ea73d-b3a9-4a39-b141-278125d95009" /> 𝐦𝐨𝐫𝐨𝐜𝐜𝐚𝐧<br>
   𝐞𝐧𝐠 / 𝐟𝐫<br>
   <a href="https://shell.atabook.org">𝐚𝐭𝐚𝐛𝐨𝐨𝐤</a> ✴︎ <a href="https://yatt4.straw.page">𝐬𝐭𝐫𝐚𝐰𝐩𝐚𝐠𝐞</a>
 </p>
@@ -30,7 +32,8 @@
   </details>
 </div>
 
-<p align="left">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img width="190" alt="image" src="https://github.com/user-attachments/assets/d6009c18-9c14-4a6d-b7b2-dd500b808961" />
+<p align="left">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img width="190" alt="shellydance" src="https://github.com/user-attachments/assets/a2cc6e38-b2a0-4e54-8153-85989fb35651" />
+" />
 </p>
 
 <img width="112" alt="image" src="https://github.com/user-attachments/assets/02d163fb-0c74-4a1b-b800-2b182e169ff6" />
