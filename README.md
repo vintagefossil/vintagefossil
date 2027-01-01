@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<img align="left" width="210" src="https://github.com/user-attachments/assets/a6648ada-5ed9-4bd5-9f67-78d95a0e133b" alt="Description">
+<img align="left" width="210" src="https://github.com/user-attachments/assets/e7a5750f-29f7-4953-9829-41bb99e37626" alt="Description">
 <img align="right" width="220" src="https://github.com/user-attachments/assets/93398c00-67b4-4455-9fac-7289799f3c57" alt="Fossilwall">
 
 <p align="middle">
