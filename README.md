@@ -5,7 +5,7 @@
 </p>
 
 <img align="left" width="210" src="https://github.com/user-attachments/assets/e7a5750f-29f7-4953-9829-41bb99e37626" alt="Description">
-<img align="right" width="220" src="https://github.com/user-attachments/assets/93398c00-67b4-4455-9fac-7289799f3c57" alt="Fossilwall">
+<img align="right" width="220" src="https://github.com/user-attachments/assets/10855d3f-4038-403d-b7b1-5614fd8a25bd" alt="Fossilwall">
 
 
 
@@ -15,6 +15,7 @@
   𝐞𝐧𝐠 / 𝐟𝐫<br>
   <a href="https://shell.atabook.org">𝐚𝐭𝐚𝐛𝐨𝐨𝐤</a> ✴︎ <a href="https://yatt4.straw.page">𝐬𝐭𝐫𝐚𝐰𝐩𝐚𝐠𝐞</a>
 </p>
+
 
 <br clear="left">
 
@@ -33,7 +34,7 @@
 </div>
 
 <p align="left">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img width="190" alt="shellydance" src="https://github.com/user-attachments/assets/a2cc6e38-b2a0-4e54-8153-85989fb35651" />
-" />
+
 </p>
 
 <img width="112" alt="image" src="https://github.com/user-attachments/assets/02d163fb-0c74-4a1b-b800-2b182e169ff6" />
