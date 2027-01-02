@@ -35,6 +35,12 @@
 
 <p align="left">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img width="190" alt="shellydance" src="https://github.com/user-attachments/assets/a2cc6e38-b2a0-4e54-8153-85989fb35651" />
 
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31y6w4ujalx3wowyoazvrmnxa4qi&cover_image=true&theme=natemoo-re&show_offline=false&background_color=0d1827&interchange=false&profanity=false&hide_remaster=false&bar_color=fffde9&bar_color_cover=true">
+  </a>
+</p>
+
 </p>
 
 <img width="112" alt="image" src="https://github.com/user-attachments/assets/02d163fb-0c74-4a1b-b800-2b182e169ff6" />
